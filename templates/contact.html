@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+  <h2>Contact</h2>
+
+  <form class="form" method="post" action="/contact">
+    <label>Naam</label>
+    <input name="name" required>
+
+    <label>Email</label>
+    <input name="email" type="email" required>
+
+    <label>Bericht</label>
+    <textarea name="message" required></textarea>
+
+    <div class="actions">
+      <button class="btn" type="submit">Versturen</button>
+    </div>
+
+    {% if ok %}
+      <div class="alert">Dankjewel! Ik heb je bericht ontvangen ✅</div>
+    {% endif %}
+  </form>
+{% endblock %}

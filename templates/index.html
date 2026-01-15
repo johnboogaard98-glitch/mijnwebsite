@@ -1,12 +1,12 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Mijn site</title>
-    <link rel="stylesheet" href="/static/css/style.css">
-</head>
-<body>
-    <h1>Mijn eerste Python website 🚀</h1>
-    <p>Dit is nu gestyled met CSS</p>
-</body>
-</html>
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
 
+{% block content %}
+  <h1>Mijn Python website 🚀</h1>
+  <p>Nu met design, formulier en login</p>
+
+  <div class="actions">
+    <a class="btn" href="/contact">Contact</a>
+    <a class="btn btn--ghost" href="/login">Login</a>
+  </div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+  <h2>Dashboard</h2>
+  <p>Welkom {{ user }} 🎉</p>
+
+  <form method="post" action="/logout">
+    <button class="btn btn--ghost">Uitloggen</button>
+  </form>
+{% endblock %}
+
